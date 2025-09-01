@@ -1,0 +1,93 @@
+@font-face{
+  font-family: 'Digital';
+  src: url('./Fonts/ds_digital/DS-DIGIB.TTF');
+}
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+body{
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #cfcfcf;
+}
+#informacion{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #6d6d6d;
+  user-select: none;
+}
+#informacion h2{
+  font-size: 2em;
+}
+#informacion h1{
+  font-family: 'Digital';
+  font-size: 8.5em;
+  display: flex;
+  align-items: center;
+}
+#informacion h1 span{
+  font-family: 'Digital';
+  font-size: 1.5em;
+}
+#informacion h3{
+  font-size: 2em;
+  font-weight: bolder;
+}
+#modo{
+  cursor: pointer;
+  position: absolute;
+  bottom: 5%;
+  left: 5%;
+  font-size: 25px;
+  color: #171717;
+}
+#informacion[class='oscuro']{
+  color: #ff914d;
+}
+#modo[class='oscuro']{
+  color: #cfcfcf;
+}
+body[class='oscuro']{
+  background-color: #171717;
+}
+
+
+@media (max-width: 767px) { 
+  #informacion h2{
+    font-size: 1.5em;
+  }
+  #informacion h1{
+    font-size: 6.5em;
+  }
+  #informacion h1 span{
+    font-size: 1.5em;
+  }
+  #informacion h3{
+    font-size: 1.5em;
+  }
+}
+
+@media (max-width: 480px){ 
+  body{
+    align-items: normal;
+  }
+  #informacion h2{
+    font-size: 1em;
+  }
+  #informacion h1{
+    font-size: 3.5em;
+  }
+  #informacion h1 span{
+    font-size: 1.5em;
+  }
+  #informacion h3{
+    font-size: 1em;
+  }
+}
